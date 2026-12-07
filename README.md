@@ -8,7 +8,7 @@
 
 </div>
 
-## hey, i'm Nikhilesh 👾
+## Hey, i'm Nikhilesh 👾
 
 C++ is my main. I build backend systems and full-stack apps, and I’m looking for my first software engineering role.
 
