@@ -1,40 +1,86 @@
-<h1 align="center">Hi 👋, I'm NIKHILESH SINGH</h1>
-<!-- <h3 align="center">A Passionate Full Stack Web Developer</h3> -->
-<!-- <img align="right" alt="Coding" width="360" src="https://gifimage.net/wp-content/uploads/2018/10/anime-gif-hi-9.gif"> -->
-
-
-<!-- <p align="left" ><a href="https://count.getloli.com/"><img src="https://count.getloli.com/get/@:nikkikharkwal"></a></p> -->
-
-- 🔭 I’m currently working on **Data Structures and Algorithms**
-
-- 🌱 I’m currently learning **Observability and better DevOps Practices**
-
-- 👯 I’m looking to collaborate on **Full-Stack Web Apps**
-
-- 💬 Ask me about **anything either I'll recall or I'll learn**
-
-- 📫 How to reach me **nikki.kharkwal@gmail.com**
- <h2> Checkout my Portfolio ⬇️</h2>
- <a href="https://nikkikharkwal.github.io" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=patreon&label=&color=F96854&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="patreon logo"  />
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codesandbox.com/nikkikharkwal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="nikkikharkwal" height="30" width="40" /></a>
-<a href="https://kaggle.com/nikkikharkwal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="nikkikharkwal" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/nikki_kharkwal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="nikki_kharkwal" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/@nikki_kharkwal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@nikki_kharkwal" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/<nikkikhtrpg>" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="<nikkikhtrpg>" height="30" width="40" /></a>
- <a href="https://codeforces.com/profile/nikki_kharkwal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="nikki_kharkwal" height="30" width="40" /></a>
- <a href="https://discord.com/users/Nikki#3298" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="https://discord.com/users/Nikki#3298" height="30" width="40" /></a>
+<p align="center">
+  <img src="profile-assets/player.svg" width="100%" alt="Nikhilesh Singh · C++ · Backend and full-stack development">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="hexo.io/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/hexoio/hexoio-icon.svg" alt="hexo" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+<div align="center">
 
-<!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nikkikharkwal&show_icons=true&locale=en&layout=compact" alt="nikkikharkwal" /></p> -->
-![](https://raw.githubusercontent.com/itgoyo/github-stats-transparent/output/generated/languages.svg)
+**[Projects](#pick-your-game)**　 /　 **[Research](#research)**　 /　 **[LeetCode](https://leetcode.com/u/nikki_kharkwal/)**　 /　 **[Email](mailto:nikki.kharkwal@gmail.com)**
 
-![Github Stats](https://github-readme-stats.vercel.app/api?username=nikkikharkwal&bg_color=30,e96443,904e95&title_color=fff&text_color=fff)
+</div>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=nikkikharkwal&theme=dracula&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
+## hey, i'm Nikhilesh 👾
+
+C++ is my main. I build backend systems and full-stack apps, and I’m looking for my first software engineering role.
+
+My favourite part of building something is figuring out how to break it. Give 50 people the same seat. Order the last burger twice. Rate a beloved anime 2/10 and see what the algorithm does.
+
+## Pick your game
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/nikkikharkwal/SeatSnap"><img src="profile-assets/seatsnap.svg" width="100%" alt="SeatSnap · Java and PostgreSQL"></a>
+<p><b>50 requests. One seat. Who gets it?</b></p>
+<p>I built a reservation service with five-minute holds and retry-safe booking. The contention test sends 50 requests for the same seat and counts how many reservations survive.</p>
+<a href="https://github.com/nikkikharkwal/SeatSnap">Read the code ↗</a> · <a href="https://seatsnap.onrender.com/">Run the demo</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://nikkikharkwal.github.io/Anime-Recommendation-System/"><img src="profile-assets/animania.svg" width="100%" alt="Animania · Python and TypeScript"></a>
+<p><b>One spicy rating changes the whole lineup.</b></p>
+<p>Rate <i>Death Note</i> a 10 and <i>Steins;Gate</i> a 9. Now give <i>Monster</i> a 2. Watch <i>Code Geass</i> jump from fourth to first.</p>
+<p><sub>Genre similarity + viewer favourites. Your ratings stay local.</sub></p>
+<a href="https://nikkikharkwal.github.io/Anime-Recommendation-System/">Try it ↗</a> · <a href="https://github.com/nikkikharkwal/Anime-Recommendation-System">Source</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/nikkikharkwal/FoodHunt"><img src="profile-assets/foodhunt.svg" width="100%" alt="FoodHunt · Node.js and Express"></a>
+<p><b>You ordered lunch. You're also the courier.</b></p>
+<p>Play all four roles in a campus delivery simulator. Open two tabs and try to buy the last burger twice. A database version check decides which checkout succeeds.</p>
+<a href="https://github.com/nikkikharkwal/FoodHunt#run-locally">Run locally ↗</a> · <a href="https://github.com/nikkikharkwal/FoodHunt/blob/main/tests.mjs">Read the tests</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://nikkikharkwal.github.io/DevTracker/"><img src="profile-assets/devtracker.svg" width="100%" alt="DevTracker · Sprint planning and reports"></a>
+<p><b>“Almost done” has entered the chat.</b></p>
+<p>Drag a ticket into review, change its estimate and see how the sprint report moves. Switch to the viewer role to see what a teammate can access.</p>
+<a href="https://nikkikharkwal.github.io/DevTracker/">Open the board ↗</a> · <a href="https://github.com/nikkikharkwal/DevTracker">Source</a>
+</td>
+</tr>
+</table>
+
+## Research
+
+**Can a model spot a vulnerability by reading code as text? Does representing it as a graph help?**
+
+I explored that question with my co-authors in *A Comparative Study of Text-Based and Graph-Based Models for Vulnerability Detection on the Devign Dataset*.
+
+## Current side quests
+
+- **C++ and algorithms** — Working through [DSA problems](https://github.com/nikkikharkwal/CodeHelp-DSA-Supreme-Batch) and practising on [Codeforces](https://codeforces.com/profile/nikki_kharkwal).
+- **Observability** — Learning how logs, metrics and traces can explain why a request got slow.
+- **Collabs** — Always up for a full-stack project with an interesting backend problem. [Send me the idea](mailto:nikki.kharkwal@gmail.com).
+
+<details>
+<summary><b>🎒 Open inventory</b></summary>
+
+| What I'm doing | What I reach for |
+| --- | --- |
+| Solving problems | C++, STL |
+| Building APIs | Java, Spring Boot, Node.js, Express |
+| Building interfaces | React, TypeScript, Vite |
+| Working with data | Python, PostgreSQL, SQLite, MySQL |
+| Shipping and testing | Git, Linux, Docker, GitHub Actions |
+
+[LeetCode](https://leetcode.com/u/nikki_kharkwal/) · [Codeforces](https://codeforces.com/profile/nikki_kharkwal) · [Kaggle](https://www.kaggle.com/nikkikharkwal) · [HackerEarth](https://www.hackerearth.com/@nikki_kharkwal) · [CodeSandbox](https://codesandbox.com/nikkikharkwal)
+
+</details>
+
+<br>
+
+<div align="center">
+
+*Ask me anything. Either I'll remember it or we'll both learn something.*
+
+<a href="https://github.com/nikkikharkwal?tab=repositories"><img src="profile-assets/continue.svg" width="100%" alt="Continue to all repositories"></a>
+
+</div>
