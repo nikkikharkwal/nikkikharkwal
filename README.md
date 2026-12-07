@@ -50,9 +50,17 @@ My favourite part of building something is figuring out how to break it. Give 50
 
 ## Research
 
-**Can a model spot a vulnerability by reading code as text? Does representing it as a graph help?**
+<a href="https://ieeexplore.ieee.org/document/11726984">
+  <img src="https://img.shields.io/badge/IEEE_Xplore-00629B?style=for-the-badge&logo=ieee&logoColor=white">
+</a>
+<img src="https://img.shields.io/badge/CISCT-2026-B59AFF?style=for-the-badge&labelColor=191915">
+<img src="https://img.shields.io/badge/Status-Published-D3FF55?style=for-the-badge&labelColor=191915">
 
-I explored that question with my co-authors in *A Comparative Study of Text-Based and Graph-Based Models for Vulnerability Detection on the Devign Dataset*.
+#### [A Comparative Study of Text-Based and Graph-Based Models for Vulnerability Detection on the Devign Dataset](https://ieeexplore.ieee.org/document/11726984)
+
+<sub>5th International Conference on Innovative Sustainable Computational Technologies · IEEE · 2026</sub>
+
+**[Read Paper ↗](https://ieeexplore.ieee.org/document/11726984)**　/　**[DOI ↗](https://doi.org/10.1109/CISCT69589.2026.11726984)**
 
 ## Current side quests
 
