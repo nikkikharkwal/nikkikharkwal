@@ -4,11 +4,11 @@
 
 <div align="center">
 
-**[Projects](#pick-your-game)**　 /　 **[Research](#research)**　 /　 **[LeetCode](https://leetcode.com/u/nikki_kharkwal/)**　 /　 **[Email](mailto:nikki.kharkwal@gmail.com)**
+**[Website ↗](https://nikkikharkwal.github.io/)**　/　**[Projects](#pick-your-game)**　/　**[Research](#research)**　/　**[LeetCode](https://leetcode.com/u/nikki_kharkwal/)**　/　**[Email](mailto:nikki.kharkwal@gmail.com)**
 
 </div>
 
-## Hey, i'm Nikhilesh 👾
+## Hey, I'm Nikhilesh 👾
 
 C++ is my main. I build backend systems and full-stack apps, and I’m looking for my first software engineering role.
 
@@ -51,10 +51,10 @@ My favourite part of building something is figuring out how to break it. Give 50
 ## Research
 
 <a href="https://ieeexplore.ieee.org/document/11726984">
-  <img src="https://img.shields.io/badge/IEEE_Xplore-00629B?style=for-the-badge&logo=ieee&logoColor=white">
+  <img src="https://img.shields.io/badge/IEEE_Xplore-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE Xplore">
 </a>
-<img src="https://img.shields.io/badge/CISCT-2026-B59AFF?style=for-the-badge&labelColor=191915">
-<img src="https://img.shields.io/badge/Status-Published-D3FF55?style=for-the-badge&labelColor=191915">
+<img src="https://img.shields.io/badge/CISCT-2026-B59AFF?style=for-the-badge&labelColor=191915" alt="CISCT 2026">
+<img src="https://img.shields.io/badge/Status-Published-D3FF55?style=for-the-badge&labelColor=191915" alt="Published">
 
 #### [A Comparative Study of Text-Based and Graph-Based Models for Vulnerability Detection on the Devign Dataset](https://ieeexplore.ieee.org/document/11726984)
 
@@ -86,6 +86,33 @@ My favourite part of building something is figuring out how to break it. Give 50
 <br>
 
 <div align="center">
+
+### 🎧 Outside the terminal
+
+*Somewhere between debugging, anime and another sunset.*
+
+<br>
+
+<a href="https://nikkikharkwal.github.io/">
+  <img src="https://img.shields.io/badge/Personal_Space-191915?style=for-the-badge&logo=googlechrome&logoColor=B59AFF" alt="Personal Website">
+</a>
+<a href="https://guns.lol/kharkwal">
+  <img src="https://img.shields.io/badge/Socials-191915?style=for-the-badge&logo=linktree&logoColor=D3FF55" alt="Socials">
+</a>
+<a href="https://discord.com/users/731803779296395305">
+  <img src="https://img.shields.io/badge/Discord-191915?style=for-the-badge&logo=discord&logoColor=B59AFF" alt="Discord">
+</a>
+<a href="https://open.spotify.com/track/3sK8wGT43QFpWrvNQsrQya">
+  <img src="https://img.shields.io/badge/On_Repeat-191915?style=for-the-badge&logo=spotify&logoColor=D3FF55" alt="Favourite Song">
+</a>
+
+<br>
+<br>
+
+<sub>♫　DtMF — Bad Bunny</sub>
+
+<br>
+<br>
 
 *Ask me anything. Either I'll remember it or we'll both learn something.*
 
